@@ -1,6 +1,6 @@
 # Shelly
 
-**A Modern Arch Package Manager**
+**A Modern Package Manager**
 
 ![Project Screenshot](assets/image/readme.webp)
 
