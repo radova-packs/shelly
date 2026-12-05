@@ -16,7 +16,7 @@ Shelly is a modern, unified package manager available directly in Radova Linux. 
 | Repository     | base                                        |     |
 | Upstream       | https://github.com/Seafoam-Labs/Shelly-ALPM |     |
 | License(s)     | GPL-3.0-only                                |     |
-| Maintainers    | Al Muhdil Karim, Kautsar                    |     |
+| Maintainers    | Al Muhdil Karim, Suyuthi Al Kautsar         |     |
 | Package Size   |                                             |     |
 | Installed Sise |                                             |     |
 | Last Buid      |                                             |     |
